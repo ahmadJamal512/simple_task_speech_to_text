@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+
+# system
+.DS_Store
+Thumbs.db
+
+# env
+.env
+.env.*
+
+# editor
+.vscode/
+.idea/
+
+
+
